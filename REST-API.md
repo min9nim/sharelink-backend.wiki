@@ -1,0 +1,8 @@
+
+#### REST API
+기능 | method | path
+--- | --- | ---
+목록조회 | GET | /links
+추가 | POST | /links
+삭제 | DELETE | /links/:id
+수정 | PUT | /links/:id
